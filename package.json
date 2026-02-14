@@ -1,0 +1,21 @@
+{
+  "name": "encoding-explorer",
+  "version": "1.0.0",
+  "description": "Step-by-step exploration of binary, ASCII, UTF-8, and hex encoding",
+  "scripts": {
+    "1:binary": "npx ts-node src/01-binary-fundamentals.ts",
+    "2:ascii": "npx ts-node src/02-ascii-encoding.ts",
+    "3:hex": "npx ts-node src/03-hex-representation.ts",
+    "4:utf8": "npx ts-node src/04-utf8-encoding.ts",
+    "5:explore": "npx ts-node src/05-interactive-explorer.ts",
+    "build": "npx tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
