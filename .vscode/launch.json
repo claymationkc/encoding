@@ -5,50 +5,45 @@
       "name": "1: Binary Fundamentals",
       "type": "node",
       "request": "launch",
-      "runtimeArgs": ["-r", "ts-node/register"],
+      "runtimeExecutable": "${workspaceFolder}/node_modules/.bin/tsx",
       "args": ["${workspaceFolder}/src/01-binary-fundamentals.ts"],
       "cwd": "${workspaceFolder}",
-      "sourceMaps": true,
       "console": "integratedTerminal"
     },
     {
       "name": "2: ASCII Encoding",
       "type": "node",
       "request": "launch",
-      "runtimeArgs": ["-r", "ts-node/register"],
+      "runtimeExecutable": "${workspaceFolder}/node_modules/.bin/tsx",
       "args": ["${workspaceFolder}/src/02-ascii-encoding.ts"],
       "cwd": "${workspaceFolder}",
-      "sourceMaps": true,
       "console": "integratedTerminal"
     },
     {
       "name": "3: Hex Representation",
       "type": "node",
       "request": "launch",
-      "runtimeArgs": ["-r", "ts-node/register"],
+      "runtimeExecutable": "${workspaceFolder}/node_modules/.bin/tsx",
       "args": ["${workspaceFolder}/src/03-hex-representation.ts"],
       "cwd": "${workspaceFolder}",
-      "sourceMaps": true,
       "console": "integratedTerminal"
     },
     {
       "name": "4: UTF-8 Encoding",
       "type": "node",
       "request": "launch",
-      "runtimeArgs": ["-r", "ts-node/register"],
+      "runtimeExecutable": "${workspaceFolder}/node_modules/.bin/tsx",
       "args": ["${workspaceFolder}/src/04-utf8-encoding.ts"],
       "cwd": "${workspaceFolder}",
-      "sourceMaps": true,
       "console": "integratedTerminal"
     },
     {
       "name": "5: Interactive Explorer",
       "type": "node",
       "request": "launch",
-      "runtimeArgs": ["-r", "ts-node/register"],
+      "runtimeExecutable": "${workspaceFolder}/node_modules/.bin/tsx",
       "args": ["${workspaceFolder}/src/05-interactive-explorer.ts"],
       "cwd": "${workspaceFolder}",
-      "sourceMaps": true,
       "console": "integratedTerminal"
     }
   ]
